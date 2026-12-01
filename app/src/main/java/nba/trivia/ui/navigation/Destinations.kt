@@ -2,6 +2,7 @@ package nba.trivia.ui.navigation
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.Place
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -14,6 +15,7 @@ enum class TopLevelDestination(val route: String, val label: String, val icon: I
     BANK("bank", "Questions", Icons.AutoMirrored.Filled.List),
     PLAY("play", "Play", Icons.Filled.PlayArrow),
     STATS("stats", "Stats", Icons.Filled.Star),
+    TEAMS("teams", "Teams", Icons.Filled.Place),
 }
 
 object Routes {

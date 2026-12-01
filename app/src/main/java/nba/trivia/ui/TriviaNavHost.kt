@@ -36,6 +36,7 @@ import nba.trivia.ui.navigation.TopLevelDestination
 import nba.trivia.ui.play.PlayScreen
 import nba.trivia.ui.quiz.QuizScreen
 import nba.trivia.ui.stats.StatsScreen
+import nba.trivia.ui.teams.TeamsScreen
 
 @Composable
 fun TriviaNavHost(navController: NavHostController = rememberNavController()) {
@@ -81,6 +82,9 @@ fun TriviaNavHost(navController: NavHostController = rememberNavController()) {
                     onQuestionClick = { navController.navigate(Routes.question(it)) },
                     onMessage = showMessage,
                 )
+            }
+            composable(TopLevelDestination.TEAMS.route) {
+                TeamsScreen()
             }
             composable(
                 Routes.QUESTION,

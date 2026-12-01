@@ -7,10 +7,13 @@ import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.flow.SharingStarted
 import nba.trivia.data.QuizRepository
+import nba.trivia.data.team.TeamRepository
 
 private const val STOP_TIMEOUT_MILLIS = 5_000L
 
 val LocalQuizRepository = staticCompositionLocalOf<QuizRepository> { error("QuizRepository was not provided") }
+
+val LocalTeamRepository = staticCompositionLocalOf<TeamRepository> { error("TeamRepository was not provided") }
 
 val WhileUiSubscribed: SharingStarted = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS)
 
